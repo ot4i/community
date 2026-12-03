@@ -13,5 +13,5 @@ This repository contains:
 ## Copyright
 
 ```text
-# Copyright contributors to the PROJECT-NAME project
+# Copyright contributors to the Open Technologies for Integration project
 ```
